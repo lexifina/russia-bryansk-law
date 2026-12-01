@@ -1,6 +1,6 @@
 # Bryansk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 22 versions, from 2026-02-09 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region32>
+Законы 2026 · 23 versions, from 2026-02-09 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region32>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,6 +11,7 @@
 | Закон № 102-З | [102-z.md](102-z.md) | 1 | 2026-11-26 |
 | Закон № 103-З | [103-z.md](103-z.md) | 1 | 2026-11-26 |
 | Закон № 104-З | [104-z.md](104-z.md) | 1 | 2026-11-26 |
+| Закон № 105-З | [105-z.md](105-z.md) | 1 | 2026-11-30 |
 | Закон № 11-З | [11-z.md](11-z.md) | 1 | 2026-02-27 |
 | Закон № 12-З | [12-z.md](12-z.md) | 1 | 2026-02-27 |
 | Закон № 13-З | [13-z.md](13-z.md) | 1 | 2026-02-27 |
