@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Bryansk Oblast: Official Internet Portal of Legal Information (region32) · `russia/bryansk/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 05:29 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-06 05:27 UTC**.
 - Acts held here: 1 450; current at the source: 1 450; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
