@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bryansk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:29 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 05:27 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Bryansk Oblast: Official Internet Portal of Legal Information (region32)](http://publication.pravo.gov.ru/documents/block/region32) | `zakony-<year>/` | daily | 2026-12-05 05:29 UTC | no change | watched |
+| [Bryansk Oblast: Official Internet Portal of Legal Information (region32)](http://publication.pravo.gov.ru/documents/block/region32) | `zakony-<year>/` | daily | 2026-12-06 05:27 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 05:26](checks/2026-12.md#ru-pravo-bryansk-20261206t052629z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:28](checks/2026-12.md#ru-pravo-bryansk-20261205t052824z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:17](checks/2026-12.md#ru-pravo-bryansk-20261204t051733z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:18](checks/2026-12.md#ru-pravo-bryansk-20261203t051809z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
