@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bryansk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:07 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Bryansk Oblast: Official Internet Portal of Legal Information (region32)](http://publication.pravo.gov.ru/documents/block/region32) | `zakony-<year>/` | daily | 2026-12-10 00:07 UTC | no change | watched |
+| [Bryansk Oblast: Official Internet Portal of Legal Information (region32)](http://publication.pravo.gov.ru/documents/block/region32) | `zakony-<year>/` | daily | 2026-12-10 00:07 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-bryansk-20261211t150419z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-bryansk-20261211t140420z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:04](checks/2026-12.md#ru-pravo-bryansk-20261211t130433z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-bryansk-20261211t120428z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-bryansk-20261211t111917z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-bryansk-20261211t100423z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-bryansk-20261211t090425z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:11](checks/2026-12.md#ru-pravo-bryansk-20261211t051151z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:06](checks/2026-12.md#ru-pravo-bryansk-20261210t000632z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:15](checks/2026-12.md#ru-pravo-bryansk-20261209t151510z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:24](checks/2026-12.md#ru-pravo-bryansk-20261208t052414z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
