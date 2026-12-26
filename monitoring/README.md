@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bryansk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Bryansk Oblast: Official Internet Portal of Legal Information (region32): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-bryansk-20261226t210927z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-bryansk-20261223t080421z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-bryansk-20261223t051027z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:04](checks/2026-12.md#ru-pravo-bryansk-20261222t150421z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:04](checks/2026-12.md#ru-pravo-bryansk-20261222t140426z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-bryansk-20261222t130419z) | pravo-bryansk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:17](checks/2026-11.md#ru-pravo-bryansk-20261129t051723z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:24](checks/2026-11.md#ru-pravo-bryansk-20261128t052418z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:15](checks/2026-11.md#ru-pravo-bryansk-20261127t051556z) | pravo-bryansk | 11 | 8 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-bryansk-law/compare/509a39778cc2...0e146879a88c) |
-| [2026-11-26 05:19](checks/2026-11.md#ru-pravo-bryansk-20261126t051951z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 05:17](checks/2026-11.md#ru-pravo-bryansk-20261125t051726z) | pravo-bryansk | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 12:56](checks/2026-11.md#ru-pravo-bryansk-20261124t125605z) | pravo-bryansk | 13 | 12 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-bryansk-law/compare/ecf8af4447e2...5cbb17b33e38) |
 
 ## Check it yourself
 
